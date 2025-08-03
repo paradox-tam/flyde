@@ -37,7 +37,7 @@
     "@flyde/editor": "workspace:*",
     "@types/pg": "^8.10.2",
     "@types/react": "~18.2.0",
-    "axios": "^1.10.0",
+    "axios": "^0.30.0",
     "pg": "^8.11.3",
     "pubsub-js": "^1.9.4",
     "react": "~18.2.0"
